@@ -1,0 +1,8 @@
+baseURL = 'https://ShaoLiCheng.github.io/'
+languageCode = 'zh-cn'
+title = 'UHC 服务端开发日志'
+theme = 'PaperMod'
+
+[params]
+    defaultTheme = "auto" # 自动切换夜间模式，对开发者很友好
+    showCodeCopyButtons = true # 开启代码块一键复制
